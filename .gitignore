@@ -1,0 +1,11 @@
+# Planilhas enviadas pelos usuários nunca devem ir para o repositório.
+*.xlsx
+*.xls
+
+# Arquivos temporários do Python.
+__pycache__/
+*.py[cod]
+
+# Configurações locais que podem conter credenciais.
+.streamlit/secrets.toml
+.env
