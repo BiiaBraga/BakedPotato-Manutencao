@@ -106,9 +106,17 @@ st.markdown("""
 
     /* Abas, tabela e textos. */
     .stTabs [data-baseweb="tab-list"] { gap: 8px; border-bottom: 2px solid var(--borda); }
-    .stTabs [data-baseweb="tab"] {
-        color: var(--azul-escuro); font-weight: 700;
-        padding: 15px 24px; line-height: 1.35;
+    /* Largura e respiro das abas. Usa o seletor role porque ele é estável
+       mesmo quando o Streamlit muda os elementos HTML internos. */
+    .stTabs [role="tab"] {
+        color: var(--azul-escuro) !important;
+        font-weight: 700 !important;
+        flex: 0 0 172px !important;
+        min-width: 172px !important;
+        min-height: 52px !important;
+        padding: 14px 22px !important;
+        box-sizing: border-box !important;
+        justify-content: center !important;
     }
     .stTabs [aria-selected="true"] {
         background: var(--azul-escuro); color: #FFFFFF !important;
